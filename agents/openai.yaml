@@ -1,0 +1,4 @@
+interface:
+  display_name: "日漫配音训练"
+  short_description: "分离日语动画对白，筛选角色样本，训练声线并对照原声复听新台词"
+  default_prompt: "请用 $anime-voice-training 检查我的已授权日漫素材，按角色筛选对白、训练声线，并用新台词试听和评估。"

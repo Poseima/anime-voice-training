@@ -1,0 +1,12 @@
+# Publish the knowledge skill only. Keep all media and training runs private.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/
+/agents/*
+!/agents/openai.yaml
+!/references/
+/references/*
+!/references/*.md
